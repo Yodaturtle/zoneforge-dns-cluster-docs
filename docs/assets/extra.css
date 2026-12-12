@@ -1,0 +1,41 @@
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #2b2b2b;
+  --md-primary-fg-color--light: #3a3a3a;
+  --md-primary-fg-color--dark: #1f1f1f;
+  --md-primary-bg-color: #ffffff;
+  --md-accent-fg-color: #c87f3c;
+  --md-typeset-a-color: #a9662b;
+  --md-text-font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --md-code-font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 0;
+  --md-primary-fg-color: #1c1c1c;
+  --md-primary-bg-color: #f2f2f2;
+  --md-default-bg-color: #202020;
+  --md-accent-fg-color: #d9934f;
+  --md-typeset-a-color: #d9934f;
+}
+
+.md-header,
+.md-tabs {
+  box-shadow: none;
+  border-bottom: 1px solid rgba(127, 127, 127, 0.25);
+}
+
+.md-typeset a {
+  text-decoration: none;
+}
+
+.md-typeset img.shot {
+  display: block;
+  margin: 1rem 0 1.4rem;
+  border: 1px solid rgba(127, 127, 127, 0.3);
+  border-radius: 6px;
+}
+
+.md-typeset table:not([class]) {
+  font-size: 0.72rem;
+}
